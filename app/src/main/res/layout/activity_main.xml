@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:background="#F5F5DC">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#A52A2A" android:textColor="#FFFFFF" android:textSize="26sp"
+        android:gravity="center" android:padding="16dp" android:text="Gra w kości. Autor: Jakub Jędrusiak" />
+    <Button android:id="@+id/rzuc" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_margin="16dp" android:backgroundTint="#D2691E" android:textColor="#FFFFFF" android:text="RZUĆ KOŚĆMI" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="4dp">
+        <ImageView android:id="@+id/kosc1" android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_weight="1" android:scaleType="fitCenter" android:padding="2dp" android:src="@drawable/question" android:contentDescription="Kość 1" />
+        <ImageView android:id="@+id/kosc2" android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_weight="1" android:scaleType="fitCenter" android:padding="2dp" android:src="@drawable/question" android:contentDescription="Kość 2" />
+        <ImageView android:id="@+id/kosc3" android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_weight="1" android:scaleType="fitCenter" android:padding="2dp" android:src="@drawable/question" android:contentDescription="Kość 3" />
+        <ImageView android:id="@+id/kosc4" android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_weight="1" android:scaleType="fitCenter" android:padding="2dp" android:src="@drawable/question" android:contentDescription="Kość 4" />
+        <ImageView android:id="@+id/kosc5" android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_weight="1" android:scaleType="fitCenter" android:padding="2dp" android:src="@drawable/question" android:contentDescription="Kość 5" />
+    </LinearLayout>
+    <TextView android:id="@+id/wynikLosowania" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:textSize="20sp" android:textColor="#000000" android:text="Wynik tego losowania: 0" />
+    <TextView android:id="@+id/wynikGry" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textSize="20sp" android:textColor="#000000" android:text="Wynik gry: 0" />
+    <Button android:id="@+id/reset" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_margin="16dp" android:backgroundTint="#D2691E" android:textColor="#FFFFFF" android:text="RESETUJ WYNIK" />
+</LinearLayout>
